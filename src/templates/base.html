@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>movie hub</title>
+    <style>
+        body {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+            margin: 50px;
+            background-color: #4A0404;
+            color: #A4B8FF;
+            line-height: 1.7;
+        }
+
+        header {
+            border-bottom: 2px dashed #A4B8FF;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .nav-links a {
+            color: #FDCD0F;
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .nav-links a:hover {
+            color: #F74C08;
+            text-decoration: underline;
+        }
+
+        .main-display {
+            background-color: #17392E;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #F74C08;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-links">
+            <a href="{% url 'home' %}">home</a>
+            <a href="{% url 'list' %}">watchlist</a>
+            <a href="{% url 'detail' %}">Next watch</a>
+
+        </div>
+    </header>
+
+    <div class="main-display">
+        {% block content %}{% endblock %}
+    </div>
+
+</body>
+
+</html>
